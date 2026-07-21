@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="IRPIN TENNIS — аматорська тенісна ліга Ірпеня" />
+  <title>IRPIN TENNIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#top" aria-label="IRPIN TENNIS">
+      <span class="ball">◉</span>
+      <span><strong>IRPIN</strong><small>TENNIS</small></span>
+    </a>
+    <nav class="nav" id="nav">
+      <a href="#tournaments">Турніри</a>
+      <a href="#players">Гравці</a>
+      <a href="#rating">Рейтинг</a>
+      <a href="#schedule">Розклад</a>
+      <a href="#about">Про лігу</a>
+    </nav>
+    <button class="menu" id="menuBtn" aria-label="Відкрити меню">☰</button>
+    <a class="button button-small" href="#join">Реєстрація</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">AMATEUR TENNIS TOUR</p>
+        <h1>IRPIN<br><span>TENNIS</span></h1>
+        <p class="subtitle">Тенісні турніри для гравців рівня 3.0–5.0</p>
+        <div class="hero-actions">
+          <a class="button" href="#tournaments">Найближчі турніри</a>
+          <a class="button button-outline" href="#rating">Рейтинг гравців</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>2 корти</strong><span>Street & Dome</span></div>
+          <div><strong>Рівні</strong><span>3.0–5.0</span></div>
+          <div><strong>Спільнота</strong><span>Ірпінь • Буча • Київ</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="dashboard">
+      <article class="card" id="tournaments">
+        <div class="card-head">
+          <h2>Найближчі турніри</h2>
+          <a href="#">Усі турніри →</a>
+        </div>
+        <div class="event">
+          <div class="date"><b>24</b><span>ТРАВ</span></div>
+          <div><strong>IRPIN TENNIS OPEN</strong><p>Street Court • рівень 3.5+</p></div>
+          <div class="spots">12 / 16<br><span>гравців</span></div>
+        </div>
+        <div class="event">
+          <div class="date"><b>31</b><span>ТРАВ</span></div>
+          <div><strong>WEEKEND CUP</strong><p>Dome Court • рівень 4.0+</p></div>
+          <div class="spots">8 / 16<br><span>гравців</span></div>
+        </div>
+        <div class="event">
+          <div class="date"><b>07</b><span>ЧЕР</span></div>
+          <div><strong>IRPIN AMATEUR TOUR</strong><p>Street Court • рівень 3.0+</p></div>
+          <div class="spots">5 / 16<br><span>гравців</span></div>
+        </div>
+      </article>
+
+      <article class="card" id="rating">
+        <div class="card-head">
+          <h2>Топ гравці</h2>
+          <a href="#">Весь рейтинг →</a>
+        </div>
+        <ol class="rating-list">
+          <li><span>Олександр І.</span><b>4.65</b></li>
+          <li><span>Андрій К.</span><b>4.35</b></li>
+          <li><span>Максим Д.</span><b>4.20</b></li>
+          <li><span>Дмитро С.</span><b>4.10</b></li>
+          <li><span>Сергій П.</span><b>3.95</b></li>
+        </ol>
+      </article>
+
+      <article class="card join-card" id="join">
+        <p class="eyebrow">IRPIN TENNIS COMMUNITY</p>
+        <h2>Приєднуйся до тенісної спільноти</h2>
+        <p>Турніри, нові знайомства та чесна спортивна боротьба.</p>
+        <a class="button" href="mailto:info@irpintennis.com">Зареєструватися</a>
+      </article>
+    </section>
+
+    <section class="features" id="about">
+      <div><h3>Чесні правила</h3><p>Прозорі турніри та об’єктивний підрахунок.</p></div>
+      <div><h3>Рейтинг гравців</h3><p>Оновлення після кожного турніру.</p></div>
+      <div id="schedule"><h3>Зручний розклад</h3><p>Матчі у зручний час на ваших кортах.</p></div>
+      <div id="players"><h3>Тенісна спільнота</h3><p>Розвиваємо аматорський теніс разом.</p></div>
+    </section>
+  </main>
+
+  <footer>
+    <span>© <span id="year"></span> IRPIN TENNIS</span>
+    <span>Ірпінь, Україна</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
